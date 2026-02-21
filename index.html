@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <title>Meine Website</title>
+  <style>
+    body { font-family: Arial; text-align:center; margin-top:50px; }
+    button { padding:10px 20px; font-size:18px; cursor:pointer; }
+    #message { margin-top:20px; color: green; font-weight:bold; }
+  </style>
+</head>
+<body>
+  <h1>Willkommen!</h1>
+  <p>Klicke auf den Button, um Zugriff zu erhalten:</p>
+  <button id="buyBtn">Buy Now</button>
+  <div id="message"></div>
+
+  <script>
+    document.getElementById("buyBtn").addEventListener("click", function() {
+      // Hier kannst du die Whitelist-Logik einbauen
+      document.getElementById("message").innerText = "Du bist jetzt auf der Whitelist!";
+    });
+  </script>
+</body>
+</html>
